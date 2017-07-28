@@ -4,5 +4,5 @@ Every file that is opened through drag and drop, recent files tab or saved tab i
 5 last opened files are shown and remembered in right side bar menu 'Recent files'.
 Recent files are shown in sorted by most recent date. If recent files contains 5 files, next unique file will replace the oldest file entry.
 
-Example of currently loaded files
-![image.png](.attachments/image-cf1a95fd-d03b-4b74-ba2a-c331c5d32313.png)
+Example of currently loaded files and recent files
+![image.png](.attachments/image-3ba5789f-a36c-405b-be0f-ad6773aef96d.png)
