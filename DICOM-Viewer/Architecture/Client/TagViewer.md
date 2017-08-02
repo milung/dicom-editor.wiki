@@ -1,1 +1,1 @@
-The TagViewer component is responsible for displaying the loaded dicom data in table form.
+The TagViewer component is responsible for displaying the loaded dicom data in table form. It receives data from the application state through its props, containing the file currently selected for viewing, the list of files selected for comparison, and information describing what type of table should be used.  
