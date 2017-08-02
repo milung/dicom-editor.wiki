@@ -1,0 +1,1 @@
+The TagViewer component is responsible for displaying the loaded dicom data in table form.
