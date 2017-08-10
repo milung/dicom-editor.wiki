@@ -2,7 +2,11 @@
 
 Application dicom viewer is a progressive web application so it can be fully used offline.
 
-PWA is implement by service worker implemented in file _**src/service-worker.js**_. This file contains functions **_activate, fetch_** and **_install_** which provides services for storing application shell and static assets to cache. 
+### Result of audit by lighthouse.
+![result.jpg](.attachments/result-d34dacaf-254e-414f-a7c7-bd1cecd28c7a.jpg)
+
+
+PWA is implement by service worker implemented in file _**src/service-worker.js**_. This file contains functions **_activate, fetch_** and **_install_** which provides services for storing application shell and static assets to cache. It fulfills all the aspects of progressive web app defined by lighthouse audit except for fast loading on 3G.
 
 ## Issues
 ### Errors in console
