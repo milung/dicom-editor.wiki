@@ -1,4 +1,4 @@
 # **File comparison**
 
-Dicom Viewer allows to compare tags of two files. The files are assigned two different colors. By default, only differences are shown. To view the common tags turn off the **_Show only diffs_** option. Common tags are printed in black color. The compared files can be viewed either in simple or in hierarchical view.
+Dicom Viewer allows to compare tags of two files. To compare the files, check their check-boxes and click COMPARE option either from the ............................The files are assigned two different colors. By default, only differences are shown. To view the common tags turn off the **_Show only diffs_** option. Common tags are printed in black color. The compared files can be viewed either in simple or in hierarchical view.
 When comparing two files, image viewer is disabled.
