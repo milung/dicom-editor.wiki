@@ -2,7 +2,7 @@
 Dicom Viewer allows loading and viewing **_dicom files._**
 Any non-DICOM format files are not supported and the application will not show any information. 
 
-###Loading files
+##**Loading files**
 
 Files can be loaded either by _dragging and dropping_ file into the application
 
@@ -16,15 +16,15 @@ Multiple files can be loaded at once.
 
 Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab.
 
-###Viewing images
+##**Viewing images**
 Image viewer provides a visualization of the currently opened loaded file’s image. Image viewer tab supports single-frame and multi-frame images. 
 To show the image click on [Image viewer](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FImage-viewer) tab.
 
-###Viewing tags
+##**Viewing tags**
 Tags of the currently selected loaded file can be displayed by clicking on the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab.
 The tags are displayed in table where each row represents one tag.
 The application provides two different views: simple and hierarchical.
 In the simple view, all tags are listed and ordered by the tag group and tag element.
 In the hierarchical view, the modules according to the file’s modality are displayed, and tags are grouped to these. 
-##Editing files
+###Editing files
 Dicom viewer supports editing files. Tags in the file can be edited, removed or added. All these functions are available directly in the [TAGS] tab. (For more information click [here](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags).)
