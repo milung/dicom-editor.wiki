@@ -1,7 +1,8 @@
 Dicom Viewer provides an export option, which downloads the file and stores it to the default download folder of the device. It is possible to export multiple files.
-There are three export options: image, tags or dicom. Selecting export option opens the following dialog window: 
+Selecting export option opens the following dialog window: 
 ![image.png](.attachments/image-009d4bc8-ab8d-44f8-bb71-56e45fe93d61.png)
-Use the checkboxes to determine in what format the files are downloaded:
+As shown in the dialog, there are three export options: image, tags or dicom. 
+Use the checkboxes to determine in which format the files are downloaded:
 - **Image** - a _.png_ image, or a zip archive of _.png_ images
 - **Tags** - an _.xlsx_ file containing the same table data as the ones seen in the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FTags) component
 - **Dicom** - a _.dcm_ file
