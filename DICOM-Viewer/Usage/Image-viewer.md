@@ -7,7 +7,7 @@ Image viewer displays single or multi frame image.
 
 # **Multi frame image**
 
-If dicom file contains more then one image, then are displayed arrows with which user can move between each images. Well as slider and header with the number of images is displayed.
+If dicom file contains more then one image, then are displayed arrows with which user can move between each images. Also slider and header with the number of images is displayed.
 
 Slider changes the position based on the currently displayed image and can be control by arrows on keyboard.
 
