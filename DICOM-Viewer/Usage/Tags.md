@@ -11,3 +11,11 @@ In tags user can see all tags from dicom file. Application offers simple and hie
 
 #**Search**
 
+- **Simple**
+
+![image.png](.attachments/image-f562f3b6-1a05-4b69-a1dd-4c8cd70fc49d.png)
+
+- **Hierarchical** 
+
+![image.png](.attachments/image-59affeed-4532-4c85-b1d4-a6b826f83c7b.png)
+
