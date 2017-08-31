@@ -18,7 +18,7 @@ Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaD
 
 ##**Viewing images**
 Image viewer provides a visualization of the currently opened loaded file’s image. Image viewer tab supports single-frame and multi-frame images. 
-To show the image click on [Image viewer](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FImage-viewer) tab.
+To show the image click on [IMAGE VIEWER](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FImage-viewer) tab.
 
 ##**Viewing tags**
 Tags of the currently selected loaded file can be displayed by clicking on the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab.
