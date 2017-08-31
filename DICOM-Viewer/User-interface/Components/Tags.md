@@ -1,4 +1,4 @@
-# **View**
+# **View** 
 
 In tags user can see all tags from dicom file. 
 
