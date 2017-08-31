@@ -1,7 +1,22 @@
 
-Drag and drop a DICOM file to show tags or image. 
+Dicom Viewer allows loading and viewing **_dicom files._**
 Any non-DICOM format files are not supported and webpage will not show any information. 
 
+###Loading files
+
+Files can be loaded either by _dragging and dropping_ file into the application
+
+![95232-200.png](.attachments/95232-200-3cc6bf1b-3916-4002-b38d-5bd50bf2d16c.png)
+
+or by clicking LOAD A FILE button and choosing files, if no files have been loaded.
+
+![load file.png](.attachments/load-file-de98ee86-8ac4-4249-a33b-1546aa02edf0.png)
+
+Multiple files can be loaded at once.
+
+Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab.
+
+###Viewing images
 To show the image click on 'Image viewer' tab.
 To show tags click the 'Tag viewer' tab.
 
