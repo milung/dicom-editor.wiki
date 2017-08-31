@@ -1,6 +1,8 @@
 # **View**
 
-In tags user can see all tags from dicom file. Application offers simple and hierarchical view. 
+In tags user can see all tags from dicom file. 
+
+Application offers simple and hierarchical view. 
 ### **Simple** - show all tags
 
 ![image.png](.attachments/image-83eb700c-9f59-4d4f-98f3-00fccdff8dfd.png)
@@ -8,6 +10,8 @@ In tags user can see all tags from dicom file. Application offers simple and hie
 ### **Hierarchical** - show tags dependent on SOP class
 
 ![image.png](.attachments/image-b4d23545-663b-46a3-8405-3801b1ee8bf2.png)
+
+##**Change**
 
 If file has changes, user can see star at the file name.
 
@@ -52,7 +56,7 @@ Tag can be deleted by red container.
 
 #**Edit tag**
 
-User can edit tag, when he clicked on blue pen.
+User can edit tag, when he clicks on blue pen.
 With green arrow he can edit tag and with red cross he can discard changes. 
 Editing is automatically validated. If everything has right format, value is green/valid.
 
