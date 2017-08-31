@@ -1,6 +1,6 @@
 
 Dicom Viewer allows loading and viewing **_dicom files._**
-Any non-DICOM format files are not supported and webpage will not show any information. 
+Any non-DICOM format files are not supported and the application will not show any information. 
 
 ###Loading files
 
