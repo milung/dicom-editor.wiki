@@ -42,11 +42,25 @@ Else is red/invalid.
 
 ![image.png](.attachments/image-b1fb1884-41a5-40f8-88fe-7e1fcfefa110.png)
 
-#**Edit tag**
-
 #**Remove tag**
 
 Tag can be deleted by red container.
 
 ![image.png](.attachments/image-0557358d-6769-45ee-abae-e537a5fea2a1.png)
+
+#**Edit tag**
+
+User can edit tag, when he clicked on blue pen.
+With green arrow he can edit tag and with red cross he can discard changes. 
+Editing is automatically validated. If everything has right format, value is green/valid.
+
+![image.png](.attachments/image-94dd5a7d-523c-4ae5-b485-e1847f932808.png)
+
+Else is red/invalid.
+
+![image.png](.attachments/image-a7530665-cf5a-414e-8877-109b0914b02e.png)
+
+If the user will move mouse over the red question mark, he can see help.
+
+![image.png](.attachments/image-377bf171-20ea-4bf2-91b2-b32a4b1f1a62.png)
 
