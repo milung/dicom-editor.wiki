@@ -1,7 +1,7 @@
 
 Image viewer displays a single or multi frame image.
 
-# **Single frame image**
+# **Single frame image** 
 
 ![image.png](.attachments/image-57f8182c-ba7f-4659-acef-c83b6d369b51.png)
 
