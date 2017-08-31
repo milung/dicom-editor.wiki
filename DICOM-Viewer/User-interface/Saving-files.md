@@ -1,0 +1,3 @@
+# **Saving files**
+
+Dicom Viewer allows to store files in the application. To do so, click **_SAVE_** button either in the bottom menu of the loaded files tab or in the left menu. The files saved in the application may be retrieved after the application restart. The list of saved files together with the 5 most recently opened can be found in **_SAVED_** tab in the right file menu. The files must have unique names, when being saved, otherwise the currently saved file of such name can be either rewritten, or not saved at all.  
