@@ -9,5 +9,4 @@ Saved files tab is represented as ElementOfDeletableList, because each file can 
 
 One popup dialog is called upon deletion from saved tab or overwrite action in the saved tab.
 
-![image.png](.attachments/image-1a54096a-d925-4a17-b3e1-eb60bf32bdbd.png)
 
