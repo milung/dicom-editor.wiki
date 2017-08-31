@@ -1,6 +1,6 @@
 Several actions can be performed over one or multiple currently selected files. Files can be selected via the _Loaded_ tab of the sidebar on the right, and actions can be accessed and performed either from the _Loaded_ tab's  _'Select action...'_ button, or the _Navigation_ component in the upper left part of the screen. Available actions are as follows:
 
-![image.png](.attachments/image-db6d0a74-8b47-4a85-a5d3-896b4b15ce20.png)
+![image.png](.attachments/image-61408222-ffbb-486d-a716-865f475f3d77.png)
 
 ## **1. Export selected files**
 This option allows the user to export all selected files in the form of a dicom file, an image (or a series of images, in case of a multiframe file) or an excel spreadsheet. Selecting this option opens the following dialog window: 
