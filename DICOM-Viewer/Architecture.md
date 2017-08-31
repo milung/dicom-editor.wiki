@@ -7,3 +7,6 @@ The client side of our application renders the website using ReactDOM. The archi
 ![image.png](.attachments/image-5f13e88d-13f2-4d6a-9d14-a49c6ccd61bb.png)
 
 The top-level component is the _App_, inside which all the other components are nested. The _App_ represents the basic layout of our website, as well as the navigation bar. The different items of the main navigation bar are represented by the _MainView_ and _SideBar_ components. These are wrapped in a _DropZone_ component that handles drag&drop events. The _MainView_ enables switching between tag view and image view, each handled by their respective components: _TagViewer_ and _ImageViewer_. The _SideBar_ allows for browsing the recently loaded files, viewing all the currently loaded files, and selecting up to 2 files for comparison. 
+
+
+![Untitled Diagram.jpg](.attachments/Untitled-Diagram-a43f9c9d-9cda-4500-a7dc-17fcaed4542b.jpg)
