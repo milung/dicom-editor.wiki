@@ -13,7 +13,7 @@ Use the checkboxes to determine in what format the files are downloaded:
 In case of exporting multiple files, or a single file in multiple formats, all output files are compressed into a zip archive before being offered for download. Clicking on the export button on the bottom right side of the dialog window instantly downloads the file(s).
 
 ## 2. Save selected files
-The Save action stores the selected files in the local index database. These files will be remembered even after they are replaced, edited or removed from the list of loaded files. Saved files can be viewed, re-loaded or deleted from the database at any time via the [Saved](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FSaved) tab of the sidebar. 
+The Save action stores the selected files in the local index database. These files will be remembered even after they are replaced, edited or removed from the list of loaded files. Saved files can be viewed, re-loaded or deleted from the database at any time via the [Saved](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FSaved) tab of the sidebar. 
 
 ## 3. Compare selected files 
 This action enables the tag viewer's comparison mode, showing differences between two files. Selecting this option is enabled only if exactly 2 files are selected. More about file comparison can be found [here](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-storage%2FComparing-files).
