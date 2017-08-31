@@ -27,4 +27,4 @@ The application provides two different views: simple and hierarchical.
 In the simple view, all tags are listed and ordered by the tag group and tag element.
 In the hierarchical view, the modules according to the file’s modality are displayed, and tags are grouped to these. 
 ###Editing files
-Dicom viewer supports editing files. Tags in the file can be edited, removed or added. All these functions are available directly in the [TAGS] tab. (For more information click [here](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags).)
+Dicom viewer supports editing files. Tags in the file can be edited, removed or added. All these functions are available directly in the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab. (For more information click [here](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags).)
