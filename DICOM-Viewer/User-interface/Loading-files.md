@@ -11,3 +11,5 @@ or by clicking LOAD A FILE button and choosing files, if no files have been load
 ![load file.png](.attachments/load-file-de98ee86-8ac4-4249-a33b-1546aa02edf0.png)
 
 Multiple files can be loaded at once.
+
+Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab.
