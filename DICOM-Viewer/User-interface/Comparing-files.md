@@ -1,7 +1,7 @@
 Two DICOM files can be compared following these steps:
 1. Load at least 2 files
 2. Select two files from the _Loaded_  tab by checking their respective check boxes
-3. Select the 'Compare' option from the list of options in the bottom menu in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab and open the tag viewer
+3. Select the 'Compare' option from the list of options in the bottom menu in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab
 
 The tag viewer now shows a table with compared data. Each file is assigned a different color, as can be seen in the loaded files list.
 Different values are shown in their files' corresponding colors to highlight the differences, and same values are shown in black color.
