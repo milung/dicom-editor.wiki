@@ -9,7 +9,10 @@ Different values are shown in their files' corresponding colors to highlight the
 Example:
 ![image.png](.attachments/image-b83fcf53-13e3-4d9e-8bde-ffaf28a74693.png)
 
-By default, only differences are shown. To view the common tags turn off the Show only diffs option. Common tags are printed in black color. ![comparison-common.png](.attachments/comparison-common-9194e7b2-888c-426a-8eaa-468da36510fd.png)
+
+By default, only differences are shown. To view the common tags turn off the Show only diffs option. Common tags are printed in black color. 
+
+![comparison-common.png](.attachments/comparison-common-2722bd70-a199-482a-b04a-533b4a26258e.png)
 
 The compared files can be viewed either in simple or in hierarchical view.
 
