@@ -8,6 +8,5 @@ Files can be loaded either by _dragging and dropping_ file into the application
 
 or by clicking LOAD FILES button and choosing files, if no files have been loaded.
 
-![load file.png](.attachments/load-file-9403817f-783e-4fd2-9185-b45afbcb792e.png)
-
+![image.png](.attachments/image-fa5c1980-a225-445b-9ae6-6ba3144dd424.png)
 Multiple files can be loaded at once.
