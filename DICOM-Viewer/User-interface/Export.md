@@ -6,3 +6,4 @@ Use the checkboxes to determine in which format the files are downloaded:
 - **Image** - a _.png_ image, or a zip archive of _.png_ images
 - **Tags** - an _.xlsx_ file containing the same table data as the ones seen in the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FTags) component
 - **Dicom** - a _.dcm_ file
+In case of exporting multiple files, or a single file in multiple formats, all output files are compressed into a zip archive before being offered for download. Clicking on the export button on the bottom right side of the dialog window instantly downloads the file(s).
