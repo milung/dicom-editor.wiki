@@ -21,6 +21,8 @@ User can search based on tag:
 - name 
 - value
 
+Search can be canceled by red cross and  can be confirmed by enter or click on find.
+
 Application allows searching in simple and hierarchical mode, also in sequences.
 
 ### **Simple**
