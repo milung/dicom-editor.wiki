@@ -1,4 +1,4 @@
-Several actions can be performed over one or multiple currently selected files. Files can be selected via the _Loaded_ tab of the sidebar on the right, and actions can be accessed and performed either from the _Loaded_ tab's  _'Select action...'_ button, or the _Navigation_ component in the upper left part of the screen. Available actions are as follows:
+Several actions can be performed over one currently opened loaded file or multiple currently selected files. Files can be selected via the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab of the sidebar on the right, and actions can be accessed and performed either from the _Loaded_ tab's  _'Select action...'_ button, or the _Navigation_ component in the upper left part of the screen. Available actions are as follows:
 
 ![image.png](.attachments/image-61408222-ffbb-486d-a716-865f475f3d77.png)
 
