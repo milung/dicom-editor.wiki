@@ -6,9 +6,6 @@ The client side of our application renders the website using ReactDOM. The archi
 
 The top-level component is the _App_, inside which all the other components are nested. The _App_ represents the basic layout of our website, as well as the navigation bar. The different items of the main navigation bar are represented by the _MainView_ and _SideBar_ components. These are wrapped in a _DropZone_ component that handles drag&drop events. The _MainView_ enables switching between tag view and image view, each handled by their respective components: _TagViewer_ and _ImageViewer_. The _SideBar_ allows for browsing the recently loaded files, viewing all the currently loaded files, and selecting up to 2 files for comparison. 
 
-DICOM viewer application uses reducer-subscriber model. Application state is used as a central unit which keeps important global information about application stored in a state. 
-Multiple containers subscribe to the Application state and listen to any changes to specific changes, for example Side bar listens to changes to files, such as loaded files, saved files etc. Subscribed containers then pass relevant information unto their child component. Components use this information to either render newly acquired data or do computations or database related actions. 
-
 ![Architecture.jpg](.attachments/Architecture-997c654d-8bc0-41fd-97f3-cf81aab7141d.jpg)
 
 #*Loaded files tab*
