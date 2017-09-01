@@ -19,6 +19,7 @@ Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaD
 #**Viewing images**
 Image viewer provides a visualization of the currently opened loaded file’s image. Image viewer tab supports single-frame and multi-frame images. 
 To show the image click on [IMAGE VIEWER](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FImage-viewer) tab.
+##![image.png](.attachments/image-753d1cf0-53f7-4802-b41f-3a98c316ee8e.png)
 
 #**Viewing tags**
 Tags of the currently selected loaded file can be displayed by clicking on the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab.
@@ -26,6 +27,7 @@ The tags are displayed in table where each row represents one tag.
 The application provides two different views: simple and hierarchical.
 In the simple view, all tags are listed and ordered by the tag group and tag element.
 In the hierarchical view, the modules according to the file’s modality are displayed, and tags are grouped to these. 
+#![image.png](.attachments/image-888f3e90-6d2a-4828-a8d3-6449f4b796d2.png)
 ##Searching in tags
 There is a simple search in the [TAGS] (https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab, which allows to search, or filter, tags in accordance to the tag's group, element, name and value.
 ##Editing files
