@@ -9,12 +9,12 @@ Application offers simple and hierarchical view. In order to switch between thos
 ### **Simple** - show all tags
 In the simple view, all tags are listed and ordered by the tag group and tag element.
 
-![image.png](.attachments/image-83eb700c-9f59-4d4f-98f3-00fccdff8dfd.png)
+##![image.png](.attachments/image-83eb700c-9f59-4d4f-98f3-00fccdff8dfd.png)
 
 ### **Hierarchical** - show tags dependent on SOP class
 In the hierarchical view, the modules according to the file’s modality are displayed, and tags are grouped to these. Tags in a module can be viewed by clicking on the module.
 
-![image.png](.attachments/image-b4d23545-663b-46a3-8405-3801b1ee8bf2.png)
+##![image.png](.attachments/image-b4d23545-663b-46a3-8405-3801b1ee8bf2.png)
 Sequences are collapsed by default in both views.
 
 #**Search**
@@ -31,11 +31,11 @@ Application allows searching in simple and hierarchical mode, also in sequences.
 
 ### **Simple**
 
-![image.png](.attachments/image-f562f3b6-1a05-4b69-a1dd-4c8cd70fc49d.png)
+##![image.png](.attachments/image-f562f3b6-1a05-4b69-a1dd-4c8cd70fc49d.png)
 
 ### **Hierarchical** 
 
-![image.png](.attachments/image-59affeed-4532-4c85-b1d4-a6b826f83c7b.png)
+##![image.png](.attachments/image-59affeed-4532-4c85-b1d4-a6b826f83c7b.png)
 
 #**Editing file**
 Dicom Viewer allows to edit a file.
@@ -49,28 +49,28 @@ A tag can be edited by clicking on the pencil at the beginning of the tag.
 Editing is automatically validated. If everything has right format, value is green/valid.
 #![image.png](.attachments/image-94dd5a7d-523c-4ae5-b485-e1847f932808.png)
 Else it is red/invalid.
-![image.png](.attachments/image-a7530665-cf5a-414e-8877-109b0914b02e.png)
+#![image.png](.attachments/image-a7530665-cf5a-414e-8877-109b0914b02e.png)
 The value has to match VR and vice-versa; the question mark under the line provides info about the acceptable format.  If the user moves their mouse over the question mark, they can see the info.
-##![image.png](.attachments/image-377bf171-20ea-4bf2-91b2-b32a4b1f1a62.png)
+#![image.png](.attachments/image-377bf171-20ea-4bf2-91b2-b32a4b1f1a62.png)
 The change can be discarded by clicking the red X, or saved either by pressing enter or by clicking the green check-mark.
 Tags within sequences can be edited, as well.
 
-![image.png](.attachments/image-94dd5a7d-523c-4ae5-b485-e1847f932808.png)
+##![image.png](.attachments/image-94dd5a7d-523c-4ae5-b485-e1847f932808.png)
 
 ###2. Removing tags
 A tag can be removed by clicking on the bin at the beginning of the tag. By clicking on the bin at a sequence (SQ) tag, the whole sequence with its sub-tags is removed.
 
-![image.png](.attachments/image-0557358d-6769-45ee-abae-e537a5fea2a1.png)
+##![image.png](.attachments/image-0557358d-6769-45ee-abae-e537a5fea2a1.png)
 
 ###3. Adding tags
 A tag can be added by clicking on the ADD TAGS button (right above the table) and filling the required fields. 
 
 All new tags are shown at the bottom of the table. The tag is added to the dicom file near similar tags. (Dicom Viewer doesn’t provide this functionality within sequences.)
 If everything has right format, value is green/valid.
-![image.png](.attachments/image-2a60b416-531f-407a-a3b2-06fd7011034e.png)
+#![image.png](.attachments/image-2a60b416-531f-407a-a3b2-06fd7011034e.png)
 
 If a file has been changed, an asterisk is shown by its name in the loaded files tab. All changes in not-saved files are lost after a refresh.
-![image.png](.attachments/image-26510383-d22e-452b-acc5-61d3bf80fee9.png)
+#![image.png](.attachments/image-26510383-d22e-452b-acc5-61d3bf80fee9.png)
 The changes are applied to the dicom file after saving the file into the application (by clicking SAVE button).
 
 
