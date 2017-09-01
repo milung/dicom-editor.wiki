@@ -72,6 +72,8 @@ If everything has right format, value is green/valid.
 If a file has been changed, an asterisk is shown by its name in the loaded files tab. All changes in not-saved files are lost after a refresh.
 #![image.png](.attachments/image-26510383-d22e-452b-acc5-61d3bf80fee9.png)
 The changes are applied to the dicom file after saving the file into the application (by clicking SAVE button).
+#
+#
 
 
 
