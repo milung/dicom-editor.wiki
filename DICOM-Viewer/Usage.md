@@ -1,5 +1,5 @@
 
-Dicom Viewer allows loading and viewing **_dicom files._**
+Dicom Viewer allows loading, viewing and editing **_dicom files._**
 Any non-DICOM format files are not supported and the application will not show any information. 
 
 #**Loading files**
