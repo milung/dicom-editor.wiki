@@ -18,4 +18,6 @@ The compared files can be viewed either in simple or in hierarchical view.
 When comparing two files, image viewer is disabled.
 
 The file comparison can be exited by clicking on a file in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab, by unchecking one of the files, or when one of the compared files is unloaded.
+#
+#
 
