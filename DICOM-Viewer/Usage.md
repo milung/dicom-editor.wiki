@@ -1,5 +1,5 @@
 
-Dicom Viewer allows loading, viewing and editing **_dicom files._**
+Dicom Viewer allows loading, viewing, comparing, exporting and editing **_dicom files._**
 Any non-DICOM format files are not supported and the application will not show any information. 
 
 #**Loading files**
@@ -34,5 +34,5 @@ There is a simple search in the [TAGS](https://milung.visualstudio.com/SDA-PwaDi
 Dicom viewer supports editing files. Tags in the file can be edited, removed or added. All these functions are available directly in the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab. (For more information click [here](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags).)
 
 #**Other features**
-The bottom menu in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FLoaded) tab, as well as the left application menu, provides more functions of Dicom Viewer. These are described in [File actions](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-actions)
+The bottom menu in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FLoaded) tab, as well as the left application menu, provides more functions of Dicom Viewer, such as comparing two dicom files, storing files in the application, exporting files. These are described in [File actions](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-actions)
 #![image.png](.attachments/image-9767f4b6-2170-43cf-ba3d-e64ac54b11ca.png)
