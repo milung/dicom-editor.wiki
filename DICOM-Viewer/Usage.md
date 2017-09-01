@@ -6,11 +6,11 @@ Any non-DICOM format files are not supported and the application will not show a
 
 Files can be loaded either by _dragging and dropping_ file into the application
 
-![95232-200.png](.attachments/95232-200-3cc6bf1b-3916-4002-b38d-5bd50bf2d16c.png)
+#![95232-200.png](.attachments/95232-200-3cc6bf1b-3916-4002-b38d-5bd50bf2d16c.png)
 
 or by clicking LOAD A FILE button and choosing files, if no files have been loaded.
 
-![load file.png](.attachments/load-file-de98ee86-8ac4-4249-a33b-1546aa02edf0.png)
+#![load file.png](.attachments/load-file-de98ee86-8ac4-4249-a33b-1546aa02edf0.png)
 
 Multiple files can be loaded at once.
 
@@ -33,3 +33,4 @@ Dicom viewer supports editing files. Tags in the file can be edited, removed or 
 
 #**Other features**
 The bottom menu in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FLoaded) tab, as well as the left application menu, provides more functions of Dicom Viewer. These are described in [File actions](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-actions)
+#![image.png](.attachments/image-9767f4b6-2170-43cf-ba3d-e64ac54b11ca.png)
