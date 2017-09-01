@@ -29,7 +29,7 @@ In the simple view, all tags are listed and ordered by the tag group and tag ele
 In the hierarchical view, the modules according to the file’s modality are displayed, and tags are grouped to these. 
 #![image.png](.attachments/image-888f3e90-6d2a-4828-a8d3-6449f4b796d2.png)
 ##Searching in tags
-There is a simple search in the [TAGS] (https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab, which allows to search, or filter, tags in accordance to the tag's group, element, name and value.
+There is a simple search in the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab, which allows to search, or filter, tags in accordance to the tag's group, element, name and value.
 ##Editing files
 Dicom viewer supports editing files. Tags in the file can be edited, removed or added. All these functions are available directly in the [TAGS](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags) tab. (For more information click [here](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FTags).)
 
