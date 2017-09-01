@@ -1,7 +1,7 @@
 
 Dicom Viewer contains an image viewer, which provides a visualization of the currently opened loaded file's image.  Image viewer supports both, single and multi frame images.
 
-# **Single frame image** 
+# **Single frame image**
 
 ![image.png](.attachments/image-57f8182c-ba7f-4659-acef-c83b6d369b51.png)
 
