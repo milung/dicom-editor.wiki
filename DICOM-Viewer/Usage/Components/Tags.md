@@ -43,7 +43,7 @@ A tag can be removed by clicking on the bin at the beginning of the tag. By clic
 ![image.png](.attachments/image-0557358d-6769-45ee-abae-e537a5fea2a1.png)
 
 ###3. Adding tags
-A tag can be added by clicking on the ADD TAGS and filling the required fields. 
+A tag can be added by clicking on the ADD TAGS button (right above the table) and filling the required fields. 
 
 All new tags are shown at the bottom of the table. The tag is added to the dicom file near similar tags. (Dicom Viewer doesn’t provide this functionality within sequences.)
 If everything has right format, value is green/valid.
