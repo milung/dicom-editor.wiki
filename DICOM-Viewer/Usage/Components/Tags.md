@@ -24,20 +24,29 @@ Tags can be:
 1. edited
 2. removed
 3. added
-#1. Editing tags
-A tag can be edited by clicking on the pencil at the beginning of the tag. The value has to match VR and vice-versa; the question mark under the line provides info about the acceptable format. Editing can be canceled by clicking the X or saved either by pressing enter or by clicking the green check-mark.
+###1. Editing tags
+A tag can be edited by clicking on the pencil at the beginning of the tag. 
+Editing is automatically validated. If everything has right format, value is green/valid.
+![image.png](.attachments/image-94dd5a7d-523c-4ae5-b485-e1847f932808.png)
+Else it is red/invalid.
+![image.png](.attachments/image-a7530665-cf5a-414e-8877-109b0914b02e.png)
+The value has to match VR and vice-versa; the question mark under the line provides info about the acceptable format.  If the user moves their mouse over the question mark, they can see the info.
+![image.png](.attachments/image-377bf171-20ea-4bf2-91b2-b32a4b1f1a62.png)
+The change can be discarded by clicking the red X, or saved either by pressing enter or by clicking the green check-mark.
 Tags within sequences can be edited, as well.
 
-// obrazok
+![image.png](.attachments/image-94dd5a7d-523c-4ae5-b485-e1847f932808.png)
 
-#2. Removing tags
+###2. Removing tags
 A tag can be removed by clicking on the bin at the beginning of the tag. By clicking on the bin at a sequence (SQ) tag, the whole sequence with its sub-tags is removed.
 
 ![image.png](.attachments/image-0557358d-6769-45ee-abae-e537a5fea2a1.png)
 
-#3. Adding tags
-A tag can be added by clicking on the ADD TAGS and filling the required fields. All new tags are shown at the bottom of the table. The tag is added to the dicom file near similar tags. (Dicom Viewer doesn’t provide this functionality within sequences.)
+###3. Adding tags
+A tag can be added by clicking on the ADD TAGS and filling the required fields. 
 
+All new tags are shown at the bottom of the table. The tag is added to the dicom file near similar tags. (Dicom Viewer doesn’t provide this functionality within sequences.)
+If everything has right format, value is green/valid.
 ![image.png](.attachments/image-2a60b416-531f-407a-a3b2-06fd7011034e.png)
 
 If a file has been changed, an asterisk is shown by its name in the loaded files tab. All changes in not-saved files are lost after a refresh.
