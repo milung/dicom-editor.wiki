@@ -2,13 +2,13 @@ Several actions can be performed over one currently opened loaded file or multip
 
 ![image.png](.attachments/image-61408222-ffbb-486d-a716-865f475f3d77.png)
 
-## **[1. Export file](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FExport)**
+## **[1. Export selected files](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-actions%2FExport)**
 This option allows the user to export all selected files in the form of a dicom file, an image (or a series of images, in case of a multiframe file) or an excel spreadsheet. 
 
-## **[2. Save selected files](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FSaving-files)**
+## **[2. Save selected files](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-actions%2FSaving-files)**
 The Save action stores the selected files in the local application's index database. These files will be remembered even after they are replaced, edited or removed from the list of loaded files.
 
-## **[3. Compare selected files](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComparing-files)** 
+## **[3. Compare selected files](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FFile-actions%2FComparing-files)** 
 This action enables the tag viewer's comparison mode, showing differences between two files. Selecting this option is enabled only if exactly 2 files are selected. 
 
 ## **4. Unload selected files**
