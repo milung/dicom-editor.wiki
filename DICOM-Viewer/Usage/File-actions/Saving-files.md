@@ -4,3 +4,4 @@ Files must have unique names, when being saved, otherwise the currently saved fi
 #![image.png](.attachments/image-200485a8-6e02-4d7b-afd3-30eec76e8ddd.png)
 A file can be removed from the application by clicking the red X next to the file name in the [SAVED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FSaved) tab in the bottom menu. (Removing a file affects only the application's inner storage).
 #
+#
