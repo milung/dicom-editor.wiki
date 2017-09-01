@@ -14,7 +14,7 @@ or by clicking LOAD A FILE button and choosing files, if no files have been load
 
 Multiple files can be loaded at once.
 
-Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUser-interface%2FComponents%2FLoaded) tab.
+Loaded files are listed in the [LOADED](https://milung.visualstudio.com/SDA-PwaDicomViewer/_wiki?pagePath=%2FDICOM-Viewer%2FUsage%2FComponents%2FLoaded) tab.
 
 #**Viewing images**
 Image viewer provides a visualization of the currently opened loaded file’s image. Image viewer tab supports single-frame and multi-frame images. 
