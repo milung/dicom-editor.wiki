@@ -6,8 +6,7 @@ The client side of our application renders the website using ReactDOM. The archi
 
 The top-level component is the _App_, inside which all the other components are nested. The _App_ represents the basic layout of our website, as well as the navigation bar. The different items of the main navigation bar are represented by the _MainView_ and _SideBar_ components. These are wrapped in a _DropZone_ component that handles drag&drop events. The _MainView_ enables switching between tag view and image view, each handled by their respective components: _TagViewer_ and _ImageViewer_. The _SideBar_ allows for browsing the recently loaded files, viewing all the currently loaded files, and selecting up to 2 files for comparison. 
 
-![Architecture.jpg](.attachments/Architecture-997c654d-8bc0-41fd-97f3-cf81aab7141d.jpg)
-
+![Architecture (1).jpg](.attachments/Architecture-(1)-689ab781-4df3-4222-add3-5c8e7c5eef10.jpg)
 #*Loaded files tab*
 Loaded files tab is subscribed to changes to palette buttons, which can change when user select different option such as compare or export options. 
 - Child element palette menu button receives option to be rendered as default option every time user selects a different option.
@@ -39,7 +38,7 @@ Main view header is subscribed to information in state to indicate what is curre
 Main view is subscribed to loaded files, selected files and current file and flag that represents whether comparison mode is active and flag that represents which tab is selected
 - Search component is a simple text field which upon pressing enter or button sets Application state with search criteria. Criteria is then distributed to table to filter table data
 - Tag viewer is a component that is responsible for viewing and modifying table data and contains other components like search bar and side bar
-![Main view.jpg](.attachments/Main-view-ce170d44-e586-4900-b2fa-e1c96d1fe683.jpg)
+![MainView.jpg](.attachments/MainView-83d5c008-c26c-4c29-9b89-e2e30e8074e7.jpg)
 
 #*Navigation*
 Navigation is mirror component to side bar and thus provides same functionality with no differences
