@@ -12,4 +12,4 @@ The JSX components representing each type of table are created using their corre
 
 The render method of the class renders a JSX component returned by the corresponding class. Before the JSX component creation is called, the data is pre-processed into the correct interface format. The extended table classes both transform the data they receive into their private TableData interface form, before feeding the data to the simple tables. The architecture of the tag viewer and its related classes can be seen in the diagram below:
 
-![TagViewerClassDiagram.png](../../../.attachments/TagViewerClassDiagram-6b77b0c3-8d15-438b-973b-1ccef6e03b8e.png)
+![TagViewerClassDiagram.png](.attachments/TagViewerClassDiagram-6b77b0c3-8d15-438b-973b-1ccef6e03b8e.png)
